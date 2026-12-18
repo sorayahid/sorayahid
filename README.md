@@ -24,6 +24,8 @@
 
 Kami percaya teknologi terbaik lahir dari pemahaman mendalam terhadap bisnis klien. Setiap solusi yang kami bangun dirancang agar **aman, andal, dan siap berkembang** bersama pertumbuhan bisnis Anda.
 
+Kunjungi situs resmi kami: **[https://sorayah.id](https://sorayah.id)** — dan lihat langsung produk unggulan kami yang telah tayang di [sorayah.id](https://sorayah.id).
+
 <div align="center">
 
 | 🎯 Fokus pada Klien | 🏗️ Rekayasa Berkualitas | 🚀 Hasil Terukur |
@@ -46,6 +48,12 @@ Kami percaya teknologi terbaik lahir dari pemahaman mendalam terhadap bisnis kli
 | 🎨 **Desain UI/UX** | Antarmuka elegan berbasis riset pengguna yang mengubah pengunjung menjadi pelanggan |
 | 📊 **Data & Analitik** | Dashboard dan integrasi data untuk keputusan bisnis yang lebih cepat dan akurat |
 | 🔌 **Integrasi & API** | Koneksi sistem yang aman: pembayaran, logistik, ERP, dan layanan pihak ketiga |
+| 🤖 **AI & Machine Learning** | Integrasi LLM dan AI generatif ke produk Anda: chatbot, asisten cerdas, dan otomasi konten |
+| 🚀 **SEO & Programmatic SEO** | Optimasi Google Search, pSEO skala ribuan halaman, dan strategi GEO untuk AI Overviews |
+| 📲 **PWA & Offline-First** | Progressive Web App yang dapat diinstal, cepat, dan tetap berfungsi tanpa koneksi internet |
+| 🛒 **E-Commerce & Pembayaran** | Toko digital dengan integrasi QRIS, payment gateway, dan otomasi transaksi |
+| 🧪 **QA, Keamanan & Audit** | Pengujian menyeluruh, hardening keamanan, dan audit kualitas kode sebelum rilis |
+| 🛠️ **Maintenance & Dukungan** | Pemantauan, pemeliharaan, dan iterasi berkelanjutan setelah peluncuran produk |
 
 </div>
 
@@ -82,6 +90,36 @@ Kami percaya teknologi terbaik lahir dari pemahaman mendalam terhadap bisnis kli
 ![MongoDB](https://img.shields.io/badge/MongoDB-4F46E5?style=flat-square&logo=mongodb&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/CI%2FCD-4F46E5?style=flat-square&logo=githubactions&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-4F46E5?style=flat-square&logo=figma&logoColor=white)
+
+**AI, SEO & Infrastruktur Modern**
+
+![Vercel](https://img.shields.io/badge/Vercel-4F46E5?style=flat-square&logo=vercel&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-4F46E5?style=flat-square&logo=cloudflare&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-4F46E5?style=flat-square&logo=redis&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-4F46E5?style=flat-square&logo=supabase&logoColor=white)
+![Drizzle ORM](https://img.shields.io/badge/Drizzle%20ORM-4F46E5?style=flat-square&logo=drizzle&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq%20AI-4F46E5?style=flat-square&logo=groq&logoColor=white)
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="---" />
+
+## 🚀 Produk Unggulan: Platform [sorayah.id](https://sorayah.id)
+
+**[Sorayah.id](https://sorayah.id)** adalah ekosistem pendidikan dan karier seumur hidup berbasis AI untuk generasi Indonesia — dari persiapan masuk PTN hingga pengembangan karier jangka panjang.
+
+<div align="center">
+
+| Produk | Apa yang Kamu Dapatkan |
+|:---|:---|
+| 🎓 [Kalkulator Peluang PTN](https://sorayah.id/kalkulator-ptn) | Estimasi peluang SNBT/SNBP berbasis data keketatan riil |
+| 📝 [Tryout CAT UTBK, CPNS & BUMN](https://sorayah.id/tryout) | Simulasi ujian berbasis komputer lengkap dengan pembahasan |
+| 🏆 [Radar Beasiswa](https://sorayah.id/beasiswa) | Beasiswa dalam dan luar negeri, terkurasi dan selalu terbaru |
+| 💼 [Lowongan Kerja Terverifikasi AI](https://sorayah.id/loker) | Loker terverifikasi AI, bebas penipuan dan iklan menyesatkan |
+| 🤖 [Sorayah AI — CV ATS & Wawancara](https://sorayah.id/ai) | Bedah CV ATS, simulasi wawancara, surat lamaran, negosiasi gaji |
+| 📚 [Direktori SNPMB & PTN](https://sorayah.id/snpmb) | Direktori kampus, jurusan, dan informasi SNPMB terlengkap |
+
+**👉 Coba langsung di [https://sorayah.id](https://sorayah.id) — gratis untuk memulai.**
 
 </div>
 
@@ -128,6 +166,8 @@ Siap membawa bisnis Anda ke tingkat berikutnya? Tim kami siap mendiskusikan kebu
 <div align="center">
 
 <img src="https://komarev.com/ghpvc/?username=sorayahid&style=flat-square&color=4f46e5&label=Pengunjung+Profil" alt="Pengunjung Profil" />
+
+🌐 **[https://sorayah.id](https://sorayah.id)** · 💻 **[sorayahid/sorayah](https://github.com/sorayahid/sorayah)** — platform Sorayah.id
 
 **© 2026 Sorayah ID** — *Digital Technology Company* · Indonesia 🇮🇩
 
