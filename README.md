@@ -129,7 +129,7 @@ Siap membawa bisnis Anda ke tingkat berikutnya? Tim kami siap mendiskusikan kebu
 
 <img src="https://komarev.com/ghpvc/?username=sorayahid&style=flat-square&color=4f46e5&label=Pengunjung+Profil" alt="Pengunjung Profil" />
 
-**© 2026 Sorayah ID** — *Digital Technology Company*
+**© 2026 Sorayah ID** — *Digital Technology Company* · Indonesia 🇮🇩
 
 Dibangun dengan 💙 oleh tim **Sorayah ID**
 
